@@ -17,7 +17,7 @@ env:
 
   zlib_version: '1.4'
 
-  openssl_version: '4.1.0'
+  openssl_version: '4.1.1'
 
   libpng_version: '1.6.59'
 
