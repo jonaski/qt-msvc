@@ -41,7 +41,7 @@ env:
 
   file_version: '5.44'
 
-  sqlite3_version: '3540100'
+  sqlite3_version: '3550000'
 
   sqlite3_year: '2026'
 
