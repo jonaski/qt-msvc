@@ -57,7 +57,7 @@ env:
 
   harfbuzz_version: '15.2.0'
 
-  mariadbclient_version: '3.4.11'
+  mariadbclient_version: '3.4.12'
 
   qt_version: '6.12.1'
 
