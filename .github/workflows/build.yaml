@@ -21,7 +21,7 @@ env:
 
   libpng_version: '1.6.59'
 
-  libjpeg_turbo_version: '3.2.1'
+  libjpeg_turbo_version: '3.2.2'
 
   pcre2_version: '10.50'
 
